@@ -1,0 +1,10 @@
+--include-directory=/usr/include
+--include-directory=/usr/include/x86_64-linux-gnu
+--include-directory=/usr/include/x86_64-linux-gnu/qt5
+--include-directory=/usr/include/x86_64-linux-gnu/qt5/QtWidgets
+--include-directory=/usr/include/x86_64-linux-gnu/qt5/QtOpenGL
+--include-directory=/usr/include/x86_64-linux-gnu/qt5/QtGui
+--include-directory=/usr/include/x86_64-linux-gnu/qt5/QtCore
+--include-directory=include
+--include-directory=source
+-std=c++20

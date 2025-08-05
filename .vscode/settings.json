@@ -1,0 +1,7 @@
+{
+	"clangd.arguments":
+	[
+		"--enable-config",
+		"-header-insertion=never"
+	],
+}
